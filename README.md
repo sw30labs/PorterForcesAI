@@ -258,3 +258,7 @@ external pages.
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE).
+
+## Repository profile
+
+- [View the repository profile](https://sw30labs.github.io/PorterForcesAI/profile/)
